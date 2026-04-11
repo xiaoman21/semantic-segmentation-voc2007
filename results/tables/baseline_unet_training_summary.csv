@@ -1,0 +1,2 @@
+model_name,best_epoch,best_val_loss,final_train_loss,final_val_loss,num_epochs,optimizer,learning_rate,loss_function,input_size
+baseline_unet,19,1.2074193853727528,1.1379568474144457,1.2074193853727528,19,Adam,0.001,CrossEntropyLoss(ignore_index=255),256x256

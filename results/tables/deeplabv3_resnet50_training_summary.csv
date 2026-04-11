@@ -1,0 +1,2 @@
+model_name,best_epoch,best_val_loss,final_train_loss,final_val_loss,num_epochs,optimizer,learning_rate,loss_function,input_size
+deeplabv3_resnet50,18,0.3602657782639696,0.12790396560036965,0.3602657782639696,18,Adam,0.001,CrossEntropyLoss(ignore_index=255),256x256

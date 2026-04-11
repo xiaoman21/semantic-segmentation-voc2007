@@ -1,0 +1,2 @@
+model_name,pixel_accuracy,mean_iou,mean_dice,mean_class_accuracy,mean_hd95,valid_hd95_images,total_images
+deeplabv3_resnet50_aug,0.9071306508425073,0.576827651590054,0.7050828846166238,0.7301467468908615,38.96644451739312,201,213

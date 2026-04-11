@@ -1,0 +1,2 @@
+model_name,pixel_accuracy,mean_iou,mean_dice,mean_class_accuracy,mean_hd95,valid_hd95_images,total_images
+unet_ce_dice,0.7365570579236463,0.03917887505727889,0.047840605413675255,0.051987668765665865,92.21797263762879,58,213

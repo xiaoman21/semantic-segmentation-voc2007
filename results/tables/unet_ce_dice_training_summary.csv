@@ -1,0 +1,2 @@
+model_name,best_epoch,best_val_loss,final_train_loss,final_val_loss,num_epochs,optimizer,learning_rate,loss_function,input_size
+unet_ce_dice,17,2.1707057661853484,2.0945193094499945,2.1707057661853484,17,Adam,0.001,CrossEntropy + Dice,256x256

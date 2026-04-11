@@ -1,0 +1,2 @@
+model_name,mean_hd95,valid_hd95_images,total_images
+deeplabv3_resnet50_aug,38.96644451739312,201,213

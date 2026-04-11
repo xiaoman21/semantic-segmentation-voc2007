@@ -1,0 +1,2 @@
+model_name,mean_hd95,valid_hd95_images,total_images
+unet_ce_dice,92.21797263762879,58,213
