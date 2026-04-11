@@ -107,6 +107,11 @@ semantic-segmentation-voc2007/
 
 ---
 ## 📦 Dataset Setup
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
 
 The Pascal VOC 2007 dataset is downloaded using the Kaggle API within the notebook.
 
@@ -120,19 +125,12 @@ os.makedirs(PROJECT_DIR, exist_ok=True)
 
 os.environ["KAGGLE_USERNAME"] = "YOUR_KAGGLE_USERNAME"
 os.environ["KAGGLE_API_TOKEN"] = "YOUR_KAGGLE_API_TOKEN"
+```
 
 Replace YOUR_KAGGLE_USERNAME and YOUR_KAGGLE_API_TOKEN with your own Kaggle credentials.
 
 The dataset will then be automatically downloaded and extracted during execution.
 
 ---
-## 📄 Report
-The full project report is available in this repository:
-report/261_project_report_XiaomanX.pdf
-
----
 ## 🔗 GitHub Repository
 https://github.com/xiaoman21/semantic-segmentation-voc2007
-
-```bash
-pip install -r requirements.txt
